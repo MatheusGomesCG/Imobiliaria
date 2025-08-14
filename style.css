@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    min-width: 1024px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.ctn-cabecario {
+    background-color: #AFDDFB;
+    margin-bottom: 20px;
+}
+
+.ctn-cabecario img{
+    width: 120px;
+}
+
+.ctn-cabecario ul li {
+    display: inline-block;
+    margin: 0 10px 20px 10px;
+}
+
+.ctn-cabecario ul li a {
+    text-decoration: none;
+    color: #000;
+}
+
+.ctn-cabecario ul li a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+    font-weight: bold;
+}
+
+.ctn-sobre {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ctn-sobre .banner {
+    width: 60%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.ctn-sobre h1{
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.ctn-sobre h2 {
+    font-size: 0.8em;
+    color: #1D80C1;
+    margin-bottom: 15px;
+}
+
+.imovel-assinatura {
+    width: 30%;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.ctn-sobre p {
+    text-align: justify;
+    margin: 0 auto;
+    max-width: 600px;
+    line-height: 18px;
+    font-size: 0.95em;
+}
+
+.ctn-sobre p .destaque{
+    font-weight: bold;
+    color: #1D80C1;
+}
+
+.ctn-servicos{
+    background-color: #1D80C1;
+}
+
+.ctn-servicos h2 {
+    color: #fff;
+    padding-top: 20px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.ctn-servicos p {
+    color: #fff;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 25px;
+    font-size: 1em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ctn-servicos p .destaque {
+    color: #F9F520;
+    font-weight: bold;
+}
+
+.servicos-oferecidos{
+    display: flex;
+    justify-content: center;
+}
+
+.ctn-servicos ul {
+    padding: 20px 20px;
+}
+
+.ctn-servicos ul li {
+    color: #fff;
+    font-size: 0.9em;
+    line-height: 25px;
+    text-align: left;
+    flex: 1;
+    text-align: left;
+    
+}
+
+.ctn-corretores {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.ctn-corretores h2{
+    color: #1D80C1;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.ctn-corretores img{
+    width: 40%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.ctn-corretores p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 25px;
+    font-size: 0.95em;
+    text-align: justify;
+}
+
+.ctn-corretores p .destaque {
+    color: #1D80C1;
+    font-weight: bold;
+}
+
+.ctn-contato {
+    margin-top: 20px;
+    background-color: #1D80C1;
+}
+
+.ctn-contato h2 {
+    padding-top: 25px;
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+.ctn-contato p {
+    color: #fff;
+    background-color: #000;
+    width: 50%;
+    padding: 10px 5px;
+    margin: 20px auto;
+    line-height: 25px;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+.ctn-contato ul {
+    text-align: center;
+    color: #fff;
+    padding-bottom: 20px;
+}
+
+.ctn-contato ul li {
+    list-style: none;
+    margin: 10px 0;
+    font-size: 0.9em;
+}
